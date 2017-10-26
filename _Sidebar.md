@@ -1,3 +1,4 @@
+Home
 ClickHouse Support
 Error codes
 FAQ

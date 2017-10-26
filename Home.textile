@@ -1,0 +1,12 @@
+<pre><code>
+Admin> SHOW DATABASES;
++-----+---------+-------------------------------+
+| seq | name    | file                          |
++-----+---------+-------------------------------+
+| 0   | main    |                               |
+| 2   | disk    | /var/lib/proxysql/proxysql.db |
+| 3   | stats   |                               |
+| 4   | monitor |                               |
++-----+---------+-------------------------------+
+4 rows in set (0.00 sec)
+</code></pre>

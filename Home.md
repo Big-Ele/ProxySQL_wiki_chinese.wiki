@@ -1,18 +1,19 @@
 Welcome to the ProxySQL wiki!
 
 ### Table of context
-[Installation](#installation)  
-[Service Management](#service-management)  
-[Multi-layer configuration system](Multi-layer-configuration-system)  
-[Tables in Admin interface](./Tables-in-Admin-interface)  
-[Scheduler](Scheduler)  
-[Tables in main database (config)](Tables-in-main-database-(config))  
-&nbsp;&nbsp;[Runtime tables](Tables-in-main-database-(config)#runtime-tables)  
-[Tables in disk database (disk)](Tables-in-disk-database-(disk))  
-[Users configuration](Users-configuration)  
-[Passwords management](Passwords-management)  
-[Servers configuration](Servers-configuration)  
-[SSL configuration](SSL-configuration)  
+### 目录
+[Installation]（安装）(#installation)  
+[Service Management]（服务管理）(#service-management)  
+[Multi-layer configuration system]（多层级配置系统）(Multi-layer-configuration-system)  
+[Tables in Admin interface]（系统配置表）(./Tables-in-Admin-interface)  
+[Scheduler]（调度）(Scheduler)  
+[Tables in main database (config)]（main库中的表）(Tables-in-main-database-(config))  
+&nbsp;&nbsp;[Runtime tables]（内存在正在使用的表）(Tables-in-main-database-(config)#runtime-tables)  
+[Tables in disk database (disk)]（磁盘上存储的表）(Tables-in-disk-database-(disk))  
+[Users configuration]（用户配置）(Users-configuration)  
+[Passwords management]（密码管理）(Passwords-management)  
+[Servers configuration]（服务管理）(Servers-configuration)  
+[SSL configuration]（SSL 管理）(SSL-configuration)  
 
 [FAQ](faq)
 

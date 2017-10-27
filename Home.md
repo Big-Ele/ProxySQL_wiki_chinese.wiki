@@ -18,7 +18,7 @@ Welcome to the ProxySQL wiki!
 [FAQ](faq)
 
 ### Installation
-Available from https://github.com/sysown/proxysql/releases.（可从https://github.com/sysown/proxysql/releases获取）  
+Available from https://github.com/sysown/proxysql/releases. （可从 https://github.com/sysown/proxysql/releases 获取）  
 Just download and use the package manager to install it.（你要做的事情就是下载系统对应的包，然后用管理器去安装它）  
 Ex:（Ubuntu 示例）
 ```bash
